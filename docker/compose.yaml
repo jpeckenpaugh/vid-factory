@@ -1,0 +1,12 @@
+services:
+  vid-factory:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - vid_factory_data:/app/backend/data
+
+volumes:
+  vid_factory_data:

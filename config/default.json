@@ -1,0 +1,17 @@
+{
+  "browserEdition": {
+    "port": 8012,
+    "opfsDatabaseFile": "vid_factory_opfs.sqlite"
+  },
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "databasePath": "backend/data/vid_factory.db"
+  },
+  "tts": {
+    "defaultVoice": "af_heart",
+    "defaultSpeed": 1.0,
+    "minSpeed": 0.75,
+    "maxSpeed": 1.25
+  }
+}
